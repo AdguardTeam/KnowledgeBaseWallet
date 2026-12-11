@@ -1,6 +1,6 @@
 ---
 title: Understanding network fees
-sidebar_position: 3
+sidebar_position: 1
 ---
 
 A **network fee** (also called a transaction fee) is a small payment you make to the blockchain when you send or swap cryptocurrency. On Ethereum and other EVM-compatible networks, it’s commonly called a **gas fee**. This fee goes to the network — not to AdGuard Wallet — and is used to process and confirm your transaction.

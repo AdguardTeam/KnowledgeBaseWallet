@@ -21,7 +21,7 @@ After the swap is sent, you can track its status in the transaction history.
 
 :::note
 
-For ERC-20 tokens, a swap with a provider may require an approval transaction first. This gives the provider permission to use your tokens. You can choose how much to approve — the exact amount needed for this swap, a custom limit, or unlimited access. See [Token approvals](/general/token-approvals) for more details.
+For ERC-20 tokens, a swap with a provider may require an approval transaction first. This gives the provider permission to use your tokens. You can choose how much to approve — the exact amount needed for this swap, a custom limit, or unlimited access. See [Token approvals](/blockchain-and-network-concepts/token-approvals) for more details.
 
 :::
 
@@ -34,7 +34,7 @@ For ERC-20 tokens, a swap with a provider may require an approval transaction fi
 
 ## Related articles
 
-- [Token approvals](/general/token-approvals)
-- [Understanding network fees](/general/network-fees)
+- [Token approvals](/blockchain-and-network-concepts/token-approvals)
+- [Understanding network fees](/blockchain-and-network-concepts/network-fees)
 - [How to send crypto](/guides/send-crypto)
 - [Transaction stuck pending](../solving-problems/solving-problems.md#transaction-stuck-pending)
