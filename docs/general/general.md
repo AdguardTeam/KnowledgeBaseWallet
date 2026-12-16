@@ -1,6 +1,6 @@
 ---
 title: General
-sidebar_position: 0
+sidebar_position: 2
 ---
 
 - [What is a seed phrase](/general/seed-phrase)
