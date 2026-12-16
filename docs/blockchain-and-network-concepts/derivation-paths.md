@@ -1,6 +1,6 @@
 ---
 title: Derivation paths
-sidebar_position: 4
+sidebar_position: 3
 ---
 
 A **derivation path** tells a wallet which keys and addresses to generate from a seed phrase. AdGuard Wallet uses these paths when you import a wallet with a seed phrase or restore it from a backup.
@@ -32,15 +32,13 @@ The full paths below are examples for the first account. The Bitcoin row lists a
 | --- | --- |
 | Ethereum and other EVM-compatible networks | `m/44'/60'/0'/0/0` |
 | Tron | `m/44'/195'/0'/0/0` |
-| Bitcoin | BIP-84 (Native SegWit, default), BIP-49 (Nested SegWit), and BIP-44 (Legacy) |
+| Bitcoin | BIP-84 (Native Segregated Witness, or Native SegWit), BIP-49 (Nested SegWit), and BIP-44 (Legacy) |
 | Solana, standard | `m/44'/501'/0'/0'` |
 | Solana, legacy | `m/44'/501'/0'` |
 
-SegWit is short for Segregated Witness.
-
 ### Solana path selection
 
-When you import a seed phrase that has activity on Solana, AdGuard Wallet scans both derivation paths. If funds or transactions are found on both, the app asks you to choose between **Standard** and **Legacy**:
+When importing an existing wallet (either manually using a seed phrase or from a cloud backup), AdGuard Wallet checks for Solana balances. If funds are found on more than one derivation path, or if network issues prevent checking balances, the app asks you to choose between **Standard** and **Legacy**:
 
 - Compare the addresses shown in AdGuard Wallet with the address in your original wallet app.
 - Choose the option with the matching address rather than relying solely on the name.
@@ -49,7 +47,7 @@ The selected Solana path can’t be changed later in settings.
 
 :::warning
 
-To switch paths, first make sure you have a secure backup of your seed phrase. Then go to *Settings* → *Wallets*, remove the wallet, and import it again selecting the other option. Without your seed phrase, you may lose access to your funds permanently.
+To switch paths, first make sure you have a secure backup of your seed phrase. Then go to *Settings* → *Wallets* to remove the wallet and import it again manually with your seed phrase, selecting the other option. If you delete a wallet without having its seed phrase, or if you remove its cloud backup during deletion, you may lose access to your funds permanently. See [How to manage multiple wallets](/guides/manage-wallets#removing-a-wallet).
 
 :::
 
