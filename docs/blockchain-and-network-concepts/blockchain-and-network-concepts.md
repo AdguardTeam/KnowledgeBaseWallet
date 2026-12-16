@@ -1,5 +1,5 @@
 ---
-title: Blockchain & network concepts
+title: Blockchain and network concepts
 sidebar_position: 0
 ---
 
