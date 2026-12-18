@@ -36,6 +36,12 @@ The full paths below are examples for the first account. The Bitcoin row lists a
 | Solana, standard | `m/44'/501'/0'/0'` |
 | Solana, legacy | `m/44'/501'/0'` |
 
+:::note
+
+AdGuard Wallet does not support Taproot derivation (BIP-86). If your original Bitcoin wallet used a Taproot path (`m/86'/0'/0'/0/0`), those addresses won’t be generated in AdGuard Wallet.
+
+:::
+
 ### Solana path selection
 
 When importing an existing wallet (either manually using a seed phrase or from a cloud backup), AdGuard Wallet checks for Solana balances. If funds are found on more than one derivation path, or if network issues prevent checking balances, the app asks you to choose between **Standard** and **Legacy**:
@@ -63,7 +69,7 @@ A zero balance does not by itself mean that funds are lost. A different path can
 
 - **Check the network and address**: Confirm which address holds the funds and verify that you’re viewing the same network in AdGuard Wallet.
 - **Check additional accounts**: If your original wallet contains several accounts, make sure you added the account that holds the funds. See [How to manage accounts](/guides/manage-accounts).
-- **Check the original wallet’s settings**: In your original wallet, check its settings or documentation to see which derivation path it uses. For Bitcoin, check whether it uses Legacy, Nested SegWit, or Native SegWit. A Bitcoin account can contain multiple addresses, so a different receiving address alone does not always mean a path mismatch.
+- **Check the original wallet’s settings**: In your original wallet, check its settings or documentation to see which derivation path it uses. For Bitcoin, check whether it uses Legacy, Nested SegWit, Native SegWit, or Taproot. A Bitcoin account can contain multiple addresses, so a different receiving address alone does not always mean a path mismatch.
 
 If the required path is not available, your original wallet used a BIP-39 passphrase, or the expected account still shows no balance, contact AdGuard support. We never ask for your seed phrase.
 
