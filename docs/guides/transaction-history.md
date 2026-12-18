@@ -72,6 +72,6 @@ If a transaction does not appear in the list or fails to load its details, try r
 - [How to send crypto](/guides/send-crypto)
 - [How to receive crypto](/guides/receive-crypto)
 - [How to swap tokens](/guides/swap-tokens)
-- [Token approvals](/general/token-approvals)
+- [Token approvals](/blockchain-and-network-concepts/token-approvals)
 - [Transaction stuck pending](../solving-problems/solving-problems.md#transaction-stuck-pending)
 - [Failed to send crypto or transaction failed](../solving-problems/solving-problems.md#failed-to-send-crypto-or-transaction-failed)

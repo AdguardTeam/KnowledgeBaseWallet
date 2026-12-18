@@ -83,7 +83,7 @@ Anyone who has your seed phrase has full access to every account in that wallet,
 
 If you approved a token for a swap and later suspect that contract is malicious or compromised, simply moving your tokens out is not enough — the approval stays active and lets the contract spend your tokens again. You have to explicitly revoke it:
 
-1. Open [Token approvals](/general/token-approvals) in AdGuard Wallet and revoke the allowances you no longer need.
+1. Open [Token approvals](/blockchain-and-network-concepts/token-approvals) in AdGuard Wallet and revoke the allowances you no longer need.
 1. Consider moving your funds to a new wallet with a fresh seed phrase.
 
 ### If your device is compromised
@@ -102,6 +102,6 @@ AdGuard Wallet cannot reverse transactions or recover funds that have been stole
 ## Related articles
 
 - [What is a seed phrase](/general/seed-phrase)
-- [Token approvals](/general/token-approvals)
+- [Token approvals](/blockchain-and-network-concepts/token-approvals)
 - [Your privacy in AdGuard Wallet](/general/privacy)
 - [How to import an existing wallet](/guides/import-wallet)

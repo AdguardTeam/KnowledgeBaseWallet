@@ -35,7 +35,7 @@ The network fee goes to the blockchain network, not to AdGuard Wallet. The fee v
 
 If you don’t have enough balance to cover the fee, the app will show a warning. Try lowering the amount or choose a different fee speed.
 
-For more details, see [Understanding network fees](/general/network-fees).
+For more details, see [Understanding network fees](/blockchain-and-network-concepts/network-fees).
 
 ## Network-specific notes
 
@@ -76,7 +76,7 @@ If a memo is required and you don’t include it, the recipient may not receive 
 
 ## Related articles
 
-- [Understanding network fees](/general/network-fees)
+- [Understanding network fees](/blockchain-and-network-concepts/network-fees)
 - [How to receive crypto](/guides/receive-crypto)
 - [Failed to send crypto or transaction failed](../solving-problems/solving-problems.md#failed-to-send-crypto-or-transaction-failed)
 - [Transaction stuck pending](../solving-problems/solving-problems.md#transaction-stuck-pending)

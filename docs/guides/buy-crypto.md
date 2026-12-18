@@ -64,6 +64,6 @@ If buy and sell are not available in your country, you will see a notice in the 
 ## Related articles
 
 - [How to swap tokens](/guides/swap-tokens)
-- [Understanding network fees](/general/network-fees)
+- [Understanding network fees](/blockchain-and-network-concepts/network-fees)
 - [What is AdGuard Wallet](/)
 - [How to keep your wallet secure](/guides/wallet-security)

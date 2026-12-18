@@ -37,4 +37,4 @@ For details on networks supported by AdGuard Wallet, see [What is AdGuard Wallet
 
 - [How to send crypto](/guides/send-crypto)
 - [What is AdGuard Wallet](/)
-- [Understanding network fees](/general/network-fees)
+- [Understanding network fees](/blockchain-and-network-concepts/network-fees)

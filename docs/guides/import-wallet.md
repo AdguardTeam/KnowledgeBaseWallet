@@ -44,4 +44,5 @@ If no backups are found, try importing manually with your seed phrase instead.
 - [How to create a new wallet](/guides/create-wallet)
 - [How to restore your wallet on a new device](/guides/restore-wallet)
 - [What is a seed phrase](/general/seed-phrase)
+- [Derivation paths](/blockchain-and-network-concepts/derivation-paths)
 - [How to keep your wallet secure](/guides/wallet-security)
